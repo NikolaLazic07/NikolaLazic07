@@ -1,16 +1,76 @@
-## Hi there 👋
+<div align="center">
+  <!-- Animirani naslov koji se kucka -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Nikola+Lazi%C4%87+%F0%9F%91%8B;Software+Development+Student;Faculty+of+Electronic+Engineering%2C+Ni%C5%A1" alt="Typing SVG" />
+</div>
 
-<!--
-**NikolaLazic07/NikolaLazic07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+
+Hi, I'm **Nikola Lazić**! I'm a student at the **Faculty of Electronic Engineering, University of Niš**, passionate about software development and turning ideas into clean, functional code.
+
+- 🎓 Studying at **Faculty of Electronic Engineering (ELFak), Niš**
+- 💻 Focused on **Software Engineering & Development**
+- 🌱 Always learning new tools, frameworks, and best practices
+- 💬 Feel free to reach out if you want to collaborate on a project!
+
+<br clear="both"/>
+
+---
+
+### 🛠️ Tech Stack 
+--C# 
+--C++ 
+--C 
+--Python 
+--Kotlin 
+--Javascript 
+--MySQL 
+--Git
+--HTML
+
+<p align="left">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=NikolaLazic07&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NikolaLazic07&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+### 📫 Connect with Me
+
+<p align="left">
+  <a href="https://github.com/NikolaLazic07" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/in/nikola-lazic-640320436" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:nikolalazic0709@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=NikolaLazic07&color=38BDF8&style=flat-square" alt="Profile views" />
+</div>
