@@ -1,6 +1,7 @@
 <div align="center">
-  <!-- Animirani naslov koji se kucka -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Nikola+Lazi%C4%87+%F0%9F%91%8B;Software+Development+Student;Faculty+of+Electronic+Engineering%2C+Ni%C5%A1" alt="Typing SVG" />
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Nikola%20Lazi%C4%87&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Software%20Development%20Student%20%7C%20ELFak%20Ni%C5%A1&descAlignY=60&descSize=20" />
+</div>
 </div>
 
 <br/>
