@@ -1,7 +1,5 @@
 <div align="center">
-<div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Nikola%20Lazi%C4%87&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Software%20Development%20Student%20%7C%20ELFak%20Ni%C5%A1&descAlignY=60&descSize=20" />
-</div>
 </div>
 
 <br/>
@@ -21,14 +19,14 @@ Hi, I'm **Nikola Lazić**! I'm a student at the **Faculty of Electronic Engineer
 
 ---
 
-### 🛠️ Tech Stack 
---C# 
---C++ 
---C 
---Python 
---Kotlin 
---Javascript 
---MySQL 
+### 🛠️ Tech Stack
+--C#
+--C++
+--C
+--Python
+--Kotlin
+--Javascript
+--MySQL
 --Git
 --HTML
 
@@ -49,8 +47,12 @@ Hi, I'm **Nikola Lazić**! I'm a student at the **Faculty of Electronic Engineer
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=NikolaLazic07&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NikolaLazic07&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=NikolaLazic07&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NikolaLazic07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=NikolaLazic07&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
@@ -61,7 +63,7 @@ Hi, I'm **Nikola Lazić**! I'm a student at the **Faculty of Electronic Engineer
   <a href="https://github.com/NikolaLazic07" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/in/nikola-lazic-640320436" target="_blank">
+  <a href="https://linkedin.com/in/nikola-lazic-640320436" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:nikolalazic0709@gmail.com">
