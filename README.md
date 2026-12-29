@@ -42,7 +42,7 @@ Hi, I'm **Nikola Lazić**! I'm a student at the **Faculty of Electronic Engineer
 | **Dynamic Website Development – JavaScript** | Singidunum University | Apr 2026 | [View](./assets/cert-js-singidunum.png) |
 | **Java Programming** | Singidunum University | Jan 2026 | [View](./assets/cert-java-singidunum.png) |
 | **Java Programming Basics** | Singidunum University | Mar 2025 | [View](./assets/cert-java-basics-singidunum.png) |
-| **RasPETLJAvanje 4.0** *(Certificate of Appreciation)* | Petlja · Ministry of Education · UNDP | — | [View](./assets/raspetljavanje-4.png) |
+| **RasPETLJAvanje 4.0** *(Certificate of Appreciation)* | Petlja · Ministry of Education · UNDP | — | [View](https://media.discordapp.net/attachments/1273948706298789898/1586146602547154954/Nikola_Lazic.png?ex=6b3583a3&is=6b343223&hm=efb9dfae8d9f07f88da33abad19ce51864d63528c86120744ded7fab0cf3bf0b&format=webp&quality=lossless&width=1536&height=1090) |
 
 <details>
   <summary>📂 Preview certificates</summary>
