@@ -39,21 +39,21 @@ Hi, I'm **Nikola Lazić**! I'm a student at the **Faculty of Electronic Engineer
 
 | Certificate / Program | Issuer | Date | Preview |
 | :--- | :--- | :--- | :--- |
-| **Dynamic Website Development – JavaScript** | Singidunum University | Apr 2026 | [View](./assets/cert-js-singidunum.png) |
-| **Java Programming** | Singidunum University | Jan 2026 | [View](./assets/cert-java-singidunum.png) |
-| **Java Programming Basics** | Singidunum University | Mar 2025 | [View](./assets/cert-java-basics-singidunum.png) |
+| **Dynamic Website Development – JavaScript** | Singidunum University | Apr 2026 | [View](https://discord.com/channels/@me/1273948706298789898/1586148390520102933) |
+| **Java Programming** | Singidunum University | Jan 2026 | [View](https://discord.com/channels/@me/1273948706298789898/1586147593090637907) |
+| **Java Programming Basics** | Singidunum University | Mar 2025 | [View](https://discord.com/channels/@me/1273948706298789898/1586147947920367727) |
 | **RasPETLJAvanje 4.0** *(Certificate of Appreciation)* | Petlja · Ministry of Education · UNDP | — | [View](https://media.discordapp.net/attachments/1273948706298789898/1586146602547154954/Nikola_Lazic.png?ex=6b3583a3&is=6b343223&hm=efb9dfae8d9f07f88da33abad19ce51864d63528c86120744ded7fab0cf3bf0b&format=webp&quality=lossless&width=1536&height=1090) |
 
 <details>
   <summary>📂 Preview certificates</summary>
   <br/>
   <p align="center">
-    <img src="./assets/cert-js-singidunum.png" width="48%" alt="Singidunum JavaScript Certificate" />
-    <img src="./assets/cert-java-singidunum.png" width="48%" alt="Singidunum Java Certificate" />
+    <img src="https://discord.com/channels/@me/1273948706298789898/1586148390520102933" width="48%" alt="Singidunum JavaScript Certificate" />
+    <img src="https://discord.com/channels/@me/1273948706298789898/1586147593090637907" width="48%" alt="Singidunum Java Certificate" />
   </p>
   <p align="center">
-    <img src="./assets/cert-java-basics-singidunum.png" width="48%" alt="Singidunum Java Basics Certificate" />
-    <img src="./assets/raspetljavanje-4.png" width="48%" alt="RasPETLJAvanje 4.0 Recognition" />
+    <img src="https://discord.com/channels/@me/1273948706298789898/1586147947920367727" width="48%" alt="Singidunum Java Basics Certificate" />
+    <img src="./assets/https://media.discordapp.net/attachments/1273948706298789898/1586146602547154954/Nikola_Lazic.png?ex=6b3583a3&is=6b343223&hm=efb9dfae8d9f07f88da33abad19ce51864d63528c86120744ded7fab0cf3bf0b&format=webp&quality=lossless&width=1536&height=1090" width="48%" alt="RasPETLJAvanje 4.0 Recognition" />
   </p>
 </details>
 
