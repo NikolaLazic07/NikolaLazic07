@@ -65,4 +65,18 @@ Click the badge below to connect with me on LinkedIn, or reach out via GitHub or
 
 <p align="left">
   <a href="https://www.linkedin.com/in/nikola-lazic-640320436" target="_blank">
-    <img src="
+    <img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  <a href="https://github.com/NikolaLazic07" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:nikolalazic0709@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=NikolaLazic07&color=38BDF8&style=flat-square" alt="Profile views" />
+</div>
