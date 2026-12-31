@@ -43,4 +43,41 @@ Hi, I'm **Nikola Lazić**! I'm a student at the **Faculty of Electronic Engineer
 | **Dynamic Website Development – JavaScript** | Singidunum University | Apr 2026 | [View](https://github.com/user-attachments/assets/49467e9b-0b2b-4b64-ab01-7201233382b5) |
 | **Java Programming** | Singidunum University | Jan 2026 | [View](https://github.com/user-attachments/assets/e4eba271-8646-4af1-a6c6-ba156a4a02de) |
 | **Java Programming Basics** | Singidunum University | Mar 2025 | [View](https://github.com/user-attachments/assets/3bc243b2-9b74-4f80-aee4-72e5ea56e8cd) |
-| **RasPETLJAvanje 4.0** *(Certificate of Appreciation)* | Petlja · Ministry of Education · UNDP | — | [View](
+| **RasPETLJAvanje 4.0** *(Certificate of Appreciation)* | Petlja · Ministry of Education · UNDP | — | [View](https://media.discordapp.net/attachments/1273948706298789898/1586146602547154954/Nikola_Lazic.png?ex=6b3583a3&is=6b343223&hm=efb9dfae8d9f07f88da33abad19ce51864d63528c86120744ded7fab0cf3bf0b&format=webp&quality=lossless&width=1536&height=1090) |
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=NikolaLazic07&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NikolaLazic07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=NikolaLazic07&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+### 📫 Connect with Me
+
+Click the badge below to connect with me on LinkedIn, or reach out via GitHub or email:
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/nikola-lazic-640320436" target="_blank">
+    <img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  <a href="https://github.com/NikolaLazic07" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:nikolalazic0709@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=NikolaLazic07&color=38BDF8&style=flat-square" alt="Profile views" />
+</div>
