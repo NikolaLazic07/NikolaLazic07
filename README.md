@@ -44,8 +44,7 @@ Hi, I'm **Nikola Lazić**! I'm a student at the **Faculty of Electronic Engineer
 | **Java Programming** | Singidunum University | Jan 2026 | [View](https://github.com/user-attachments/assets/e4eba271-8646-4af1-a6c6-ba156a4a02de) |
 | **Java Programming Basics** | Singidunum University | Mar 2025 | [View](https://github.com/user-attachments/assets/3bc243b2-9b74-4f80-aee4-72e5ea56e8cd) |
 | **RasPETLJAvanje 4.0** *(Certificate of Appreciation)* | Petlja · Ministry of Education · UNDP | — | [View](https://media.discordapp.net/attachments/1273948706298789898/1586146602547154954/Nikola_Lazic.png?ex=6b3583a3&is=6b343223&hm=efb9dfae8d9f07f88da33abad19ce51864d63528c86120744ded7fab0cf3bf0b&format=webp&quality=lossless&width=1536&height=1090) |
-| **MET Game Jam 2026** *(Certificate of Participation)* | Metropolitan University Belgrade | Feb 2026 | [View](<img width="3785" height="2645" alt="GGJ sertifikat" src="https://github.com/user-attachments/assets/3e6ffb05-7bf4-4730-aae9-9a2b95ccc35f" />
-) |
+| **MET Game Jam 2026** *(Certificate of Participation)* | Metropolitan University Belgrade | Feb 2026 | [View](https://github.com/user-attachments/assets/3e6ffb05-7bf4-4730-aae9-9a2b95ccc35f) |
 
 ---
 
