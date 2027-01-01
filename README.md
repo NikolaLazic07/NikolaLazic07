@@ -12,7 +12,7 @@ Hi, I'm **Nikola Lazić**! I'm a student at the **Faculty of Electronic Engineer
 
 - 🎓 Studying at **Faculty of Electronic Engineering (ELFak), Niš**
 - 💻 Focused on **Software Engineering & Development**
-- 🌱 Always learning new tools, frameworks, and best practices!
+- 🌱 Always learning new tools, frameworks, and best practices.
 - 💬 Feel free to reach out if you want to collaborate on a project!
 
 <br clear="both"/>
